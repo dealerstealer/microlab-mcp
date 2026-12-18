@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dealerstealer/ai-document-tools",
+  "title": "AI Document Tools: PDF, Office, HTML to Markdown, RAG",
+  "description": "PDF/Office/HTML to clean Markdown, RAG chunking, language detection and near-duplicate search.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dealerstealer/microlab-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/ai-document-tools-pdf-office-html-to-markdown-rag-chunking",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai-document-tools-pdf-office-html-to-markdown-rag-chunking.mcpize.run",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your MCPize API key>. Free plan: 50 calls/month at mcpize.com, Pro $9/month.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dealerstealer/geo-time-tools",
+  "title": "Geo & Time: ZIP Distance, Cities, Airports, Holidays",
+  "description": "ZIP distance and radius, city search, reverse geocode, airports, business days, holidays, units.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dealerstealer/microlab-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/geo-time-tools-zip-distance-cities-airports-business-days",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://geo-time-tools-zip-distance-cities-airports-business-days.mcpize.run",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your MCPize API key>. Free plan: 50 calls/month at mcpize.com, Pro $9/month.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

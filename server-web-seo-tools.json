@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dealerstealer/web-seo-tools",
+  "title": "Web & SEO Tools: Link Preview, URL Status, RSS",
+  "description": "Page metadata/link previews, URL status and redirects, RSS to JSON, user-agent parsing.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dealerstealer/microlab-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/web-seo-tools-link-preview-url-status-rss-to-json-user-agent",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://web-seo-tools-link-preview-url-status-rss-to-json-user-agent.mcpize.run",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your MCPize API key>. Free plan: 50 calls/month at mcpize.com, Pro $9/month.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

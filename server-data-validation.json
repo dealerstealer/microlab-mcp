@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dealerstealer/data-validation",
+  "title": "Data Validation: Phone, VAT, IBAN, Tax ID, IMEI",
+  "description": "Validate phone, VAT, IBAN, tax ID, IMEI, barcodes, US addresses and password strength.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dealerstealer/microlab-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/data-validation-toolkit-phone-vat-iban-tax-id-imei-barcode",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data-validation-toolkit-phone-vat-iban-tax-id-imei-barcode.mcpize.run",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your MCPize API key>. Free plan: 50 calls/month at mcpize.com, Pro $9/month.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
